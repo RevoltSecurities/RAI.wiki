@@ -1,5 +1,3 @@
-# Usage
-
 This page explains how to use the **RAI** command-line interface (CLI).
 
 ## Basic Usage
