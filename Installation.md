@@ -1,5 +1,3 @@
-# Installation
-
 This page provides instructions on how to install **RAI** on your system.
 
 ## Prerequisites
