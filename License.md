@@ -1,5 +1,3 @@
-# License
-
 RAI is licensed under the MIT License.
 
 ```
