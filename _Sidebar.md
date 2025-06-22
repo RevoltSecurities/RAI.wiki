@@ -1,0 +1,6 @@
+- [Home](Home)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Configuration](Configuration)
+- [Screenshots](Screenshots)
+- [License](License) 
