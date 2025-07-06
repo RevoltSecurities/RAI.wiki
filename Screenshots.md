@@ -64,4 +64,22 @@ When using the GUI, configuration files are automatically saved to `~/.config/RA
 4. **Configure memory** if needed for your use case
 5. **Save your configuration** and start using RAI
 
-The GUI makes it easy to get started with RAI without needing to understand YAML syntax or manually edit configuration files. 
+The GUI makes it easy to get started with RAI without needing to understand YAML syntax or manually edit configuration files.
+
+## Additional Screenshots
+
+### RAI Interface Screenshots
+
+Here are some additional screenshots showing RAI in action:
+
+![RAI Screenshot 1](https://raw.githubusercontent.com/RevoltSecurities/RAI/refs/heads/v1.0.1/static/rai_help_menu.png)
+*RAI interface showing the main application window*
+
+![RAI Screenshot 2](https://raw.githubusercontent.com/RevoltSecurities/RAI/refs/heads/v1.0.1/static/rai_config.png)
+*RAI interface demonstrating agent interaction*
+
+![RAI Screenshot 3](https://raw.githubusercontent.com/RevoltSecurities/RAI/refs/heads/v1.0.1/static/rai_web_ui_logs.png)
+*RAI logs showing detailed application activity and debugging information*
+
+![RAI Screenshot 4](https://raw.githubusercontent.com/RevoltSecurities/RAI/refs/heads/v1.0.1/static/web_playground.png)
+*RAI web interface based on Agno framework, web UI chatbot for interactive agent communication* 
