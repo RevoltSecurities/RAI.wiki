@@ -49,6 +49,9 @@ To get started with RAI, follow these steps:
 3. **[Usage](Usage)**: Learn the basic commands and start interacting with your AI agents.
 4. **[Examples](Examples)**: Explore practical examples for various cybersecurity scenarios.
 
+![RAI in Action](https://raw.githubusercontent.com/RevoltSecurities/RAI/refs/heads/v1.0.1/static/rai_help_menu.png)
+*RAI interface showing the main application window with agent interaction*
+
 ## Documentation Sections
 
 ### Core Documentation
