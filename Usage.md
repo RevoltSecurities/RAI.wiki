@@ -63,4 +63,14 @@ To update RAI to the latest version, run the following command:
 
 ```bash
 rai -up
-``` 
+```
+
+## CLI Interface Example
+
+Here's what the RAI interactive shell looks like in action:
+
+![RAI GUI Configuration](https://raw.githubusercontent.com/RevoltSecurities/RAI/refs/heads/v1.0.1/static/rai_web_ui_logs.png)
+*RAI logs showing detailed application activity and debugging information*
+
+![RAI Advanced Features](https://raw.githubusercontent.com/RevoltSecurities/RAI/refs/heads/v1.0.1/static/web_playground.png)
+*RAI web interface based on Agno framework, web UI chatbot for interactive agent communication* 
