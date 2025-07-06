@@ -1,5 +1,3 @@
-RAI uses a YAML file to configure agents and teams. By default, it looks for a file named `raiagent.yaml` in `$HOME/.config/RAI/`. You can also specify a custom path using the `-cp` or `--config-path` flag.
-
 ## GUI Configuration (Recommended)
 
 **Don't want to manually edit YAML files?** Use RAI's built-in GUI configuration tool:
@@ -15,6 +13,9 @@ This opens a graphical interface where you can easily:
 - Save configurations without writing YAML
 
 **Note:** Configuration files created through the GUI are saved to `~/.config/RAI/raiconfig.yaml`.
+
+![RAI CLI Interface](https://raw.githubusercontent.com/RevoltSecurities/RAI/refs/heads/v1.0.1/static/rai_config.png)
+*RAI command-line interface showing agent interaction and commands*
 
 ## Manual YAML Configuration
 
