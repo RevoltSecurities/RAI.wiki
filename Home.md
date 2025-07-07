@@ -1,7 +1,7 @@
 ## Welcome to the official wiki for **RAI (Revolt AI Agent)**!
 
 <h1 align="center">
-  <img src="https://raw.githubusercontent.com/RevoltSecurities/RAI/refs/heads/v1.0.1/static/rai-demo.jpg" alt="RAI" width="450px">
+  <img src="https://raw.githubusercontent.com/RevoltSecurities/RAI/refs/heads/main/static/rai-logo.png" alt="RAI" width="450px">
   <br>
 </h1>
 
