@@ -100,6 +100,9 @@ INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
 4. When prompted, enter:
    - **ENDPOINT URL**: `http://127.0.0.1:8080/v1`
    - **Name**: (Any name you like, e.g., `Local RAI API`)
+
+![Add Endpoint](https://raw.githubusercontent.com/RevoltSecurities/RAI/refs/heads/v1.0.1/static/add_endpoint.png)
+
 5. Save the endpoint. You can now interact with your RAI agents via the Agno web UI.
 
 ---
