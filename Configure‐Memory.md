@@ -1,21 +1,13 @@
 You can configure memory for your agents and teams directly from the RAI GUI—no manual file editing needed.
 
-## Step 1: Launch the GUI
-
-Start the RAI GUI with:
-
-```bash
-rai -gui
-```
-
-## Step 2: Configure Memory
+## Step 4: Configure Memory
 
 1. In the GUI, go to the **Memory** or **Settings** section.
 2. Click **Add Memory** or **Configure Memory**.
 3. Fill in the fields:
-   - **Type**: (e.g., `local`, `chroma`, etc.)
-   - **Path/Host/Port**: Depending on the memory type
+   - **Type**: (e.g., `model`, `memory context`, etc.)
 4. Click **Save Memory**.
+5. After all agents,teams and memory are configured then Click **Save Agent** to finish.
 
 Your memory backend is now configured and ready for use! 
 
