@@ -1,5 +1,3 @@
-You do not need to manually edit the configuration file to create an agent. Instead, use the RAI GUI for a user-friendly experience.
-
 ## Step 1: Launch the GUI
 
 Start the RAI GUI with:
