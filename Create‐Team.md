@@ -1,13 +1,3 @@
-No need to manually edit configuration files! Use the RAI GUI for easy team creation.
-
-## Step 1: Launch the GUI
-
-Start the RAI GUI with:
-
-```bash
-rai -gui
-```
-
 ## Step 2: Add a New Team
 
 1. In the GUI, go to the **Teams** section.
