@@ -22,7 +22,8 @@ rai -gui
    - **Interactions from History**: (default is 15)
    - Enable or disable: History, Agent Think, Markdown
 3. (Optional) Click **+ Add Tool** to add tools for your agent.
-4. Click **Save Agent** to finish.
+4. To add more agents click **add agent** again and complete your configuration
+5. After all agents are configured then Click **Save Agent** to finish.
 
 Your agent is now ready to use—no manual config editing required! 
 
