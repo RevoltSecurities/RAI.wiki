@@ -1,6 +1,6 @@
-## Step 2: Add a New Team
+## Step 3: Add a New Team
 
-1. In the GUI, go to the **Teams** section.
+1. In the same GUI session, go to the **Teams** section.
 2. Click **Add Team**.
 3. Fill in the fields:
    - **Team Name**
